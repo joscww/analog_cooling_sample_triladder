@@ -1,0 +1,10 @@
+# tested with Python 3.12.4
+numpy>=2.3
+scipy>=1.16
+matplotlib>=3.9
+qutip>=5.2
+tqdm>=4.66
+bezier>=2024.6
+# optional: only for interactive / connectivity plots in qt_qubit_sys
+ipywidgets>=8.1
+networkx
